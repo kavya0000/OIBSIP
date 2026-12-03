@@ -21,7 +21,7 @@ This repository contains my Data Analytics projects for the Oasis Infobyte Inter
 ## Project summaries
 
 ### 1. EDA on Retail Sales
-Analysis of 1,000 retail transactions (total revenue 456,000). Findings include a revenue split driven by price point rather than category, equal spending by gender, higher average spend among younger customers, and a weak Q3 (September is the lowest month). The notebook closes with four actionable business recommendations.
+Analysis of 1,000 retail transactions (total revenue 456,000). Findings include a revenue split driven by price point rather than category, equal spending by gender, higher average spend among younger customers, and a weak Q3 (September is the lowest month). The notebook closes with four actionable business recommendations. A supplementary notebook separately analyses the top 10 individual products using the UCI Online Retail dataset.
 
 ### 2. Cleaning Data (Titanic)
 Takes the raw Titanic dataset through a documented cleaning workflow: data quality report, missing-value strategy per column (Age by Pclass and Sex median, Embarked by mode, Cabin replaced by a flag), duplicate check, standardisation, IQR outlier treatment, data type correction and a before-versus-after summary. The cleaned data is saved to a CSV.
@@ -37,6 +37,7 @@ Predicts whether a red wine is rated "good" (quality 7 or 8) from 11 chemical me
 OIBSIP/
 ├── DataAnalytics-L1-EDARetailSales/
 │   ├── Poleboina_Kavya_L1_Task1_EDA_RetailSales.ipynb
+│   ├── Poleboina_Kavya_L1_Task1_Top10_Products.ipynb
 │   ├── retail_sales_dataset.csv
 │   ├── README.md
 │   └── screenshots/
