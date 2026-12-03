@@ -69,7 +69,7 @@ OIBSIP/
    ```bash
    pip install pandas numpy matplotlib seaborn scikit-learn jupyter
    ```
-3. Open a project folder, start `jupyter notebook`, open the `.ipynb` file and choose **Run All**. The dataset is already in each folder.
+3. Open a project folder, start `jupyter notebook`, open the `.ipynb` file and choose **Run All**. The primary datasets are included in their respective project folders. The supplementary Top 10 Products notebook requires the UCI Online Retail dataset, which can be downloaded separately.
 
 ---
 
