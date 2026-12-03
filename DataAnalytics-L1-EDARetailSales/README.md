@@ -72,12 +72,12 @@ The original retail sales dataset contains product categories but does not provi
 1. PAPER CRAFT, LITTLE BIRDIE recorded the highest sales volume, with **80,995 units sold**.
 2. MEDIUM CERAMIC TOP STORAGE JAR ranked second, with **78,033 units sold**.
 3. WORLD WAR 2 GLIDERS ASSTD DESIGNS ranked third, with **54,951 units sold**.
-4. PAPER CRAFT, LITTLE BIRDIE generated **£168,469.60** in revenue across one invoice, indicating a possible bulk purchase.
+4. PAPER CRAFT, LITTLE BIRDIE generated **£168,469.60** in revenue across one invoice, which warrants investigation as a possible bulk transaction or data-quality anomaly.
 
 ### Recommendations
 
 1. Maintain sufficient inventory for high-demand products.
-2. Investigate bulk purchases to understand customer buying patterns.
+2. Investigate the unusually large PAPER CRAFT, LITTLE BIRDIE invoice and validate its quantity before drawing conclusions about customer demand.
 3. Use targeted promotions to improve sales of lower-volume products.
 
 ### Supplementary Dataset Source
@@ -91,6 +91,8 @@ https://doi.org/10.24432/C5BW33
 ## Screenshots
 
 ![Sales by category](screenshots/sales_by_category.png)
+
+![Quantity sold by category](screenshots/quantity_by_category.png)
 
 ![Top 10 items](screenshots/top10_items.png)
 
