@@ -57,6 +57,10 @@ Confusion matrices: ![Confusion matrices](screenshots/confusion_matrices.png)
 
 Feature importance: ![Feature importance](screenshots/feature_importance.png)
 
+Top features by quality: ![Top features by quality](screenshots/top_features_by_quality.png)
+
+Feature distributions: ![Feature distributions](screenshots/feature_distributions.png)
+
 Model comparison: ![Model comparison](screenshots/model_comparison.png)
 
 ## Files in this folder

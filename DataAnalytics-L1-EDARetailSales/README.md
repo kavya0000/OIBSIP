@@ -84,7 +84,7 @@ The original retail sales dataset contains product categories but does not provi
 
 Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository.
 
-https://doi.org/10.24432/C5BW33
+[UCI Machine Learning Repository – Online Retail](https://doi.org/10.24432/C5BW33)
 
 **Methodology Note:** The original OIBSIP retail dataset and the UCI Online Retail dataset were analyzed independently. They were not combined because they contain different data structures and information.
 
@@ -94,7 +94,11 @@ https://doi.org/10.24432/C5BW33
 
 ![Quantity sold by category](screenshots/quantity_by_category.png)
 
-![Top 10 items](screenshots/top10_items.png)
+![Top 10 category and price-point combinations by revenue](screenshots/top10_items.png)
+
+*This chart ranks category + price-point combinations in the original OIBSIP dataset; it does not represent individual product names.*
+
+![Top 10 individual products by units sold (UCI Online Retail)](screenshots/top10_individual_products.png)
 
 ![Sales by gender](screenshots/sales_by_gender.png)
 

@@ -41,18 +41,20 @@ OIBSIP/
 │   ├── retail_sales_dataset.csv
 │   ├── README.md
 │   └── screenshots/
+│       ├── ... (9 original EDA charts)
+│       └── top10_individual_products.png (UCI supplementary analysis)
 ├── DataAnalytics-L1-CleaningData/
 │   ├── Poleboina_Kavya_Task3.ipynb
 │   ├── Titanic-Dataset.csv
 │   ├── Titanic_cleaned.csv
 │   ├── README.md
-│   └── screenshots/
+│   └── screenshots/ (2 cleaning charts)
 ├── DataAnalytics-L2-WineQualityPrediction/
 │   ├── Poleboina_Kavya_L2_Task2_WineQuality.ipynb
 │   ├── winequality-red.csv
 │   ├── wine_quality_processed.csv
 │   ├── README.md
-│   └── screenshots/
+│   └── screenshots/ (7 model and EDA charts)
 └── README.md
 ```
 
@@ -67,14 +69,15 @@ OIBSIP/
    ```
 2. Install the libraries:
    ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+   pip install pandas numpy matplotlib seaborn scikit-learn jupyter openpyxl
    ```
-3. Open a project folder, start `jupyter notebook`, open the `.ipynb` file and choose **Run All**. The primary datasets are included in their respective project folders. The supplementary Top 10 Products notebook requires the UCI Online Retail dataset, which can be downloaded separately.
+3. Open a project folder, start `jupyter notebook`, open the `.ipynb` file and choose **Run All**. The primary datasets are included in their respective project folders. The supplementary Top 10 Products notebook requires the UCI Online Retail `Online Retail.xlsx` file. Download it from the [UCI Machine Learning Repository](https://doi.org/10.24432/C5BW33) and place it beside the supplementary notebook; Google Colab users can upload it when prompted.
 
 ---
 
 ## Datasets and sources
-- **Retail Sales:** retail transactions dataset, 1,000 rows.
+- **Retail Sales (main EDA):** retail transactions dataset, 1,000 rows, included in the repository.
+- **Retail Sales (supplementary individual-product ranking):** UCI Online Retail dataset; downloaded separately because it is a separate source and is not merged with the main dataset.
 - **Titanic:** Kaggle, "Titanic Dataset" by M Yasser H (CC0 Public Domain).
 - **Wine Quality:** Cortez et al. (2009), UCI Machine Learning Repository / Kaggle (CC BY 4.0).
 
