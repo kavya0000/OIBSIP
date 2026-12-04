@@ -14,7 +14,7 @@ This repository contains my Data Analytics projects completed as part of the Oas
 |---|---|---|---|---|
 | 1 | Level 1, Task 1 | [EDA on Retail Sales](DataAnalytics-L1-EDARetailSales/) | Descriptive statistics, time-series trends, demographics, correlation heatmap | Items priced 300 or 500 account for **39.6% of transactions but 88.4% of revenue** |
 | 2 | Level 1, Task 3 | [Cleaning Data (Titanic)](DataAnalytics-L1-CleaningData/) | Data quality report, group-median imputation, IQR outlier handling, data type correction | **866 null values reduced to 0**, with every decision documented |
-| 3 | Level 2, Task 2 | [Wine Quality Prediction](DataAnalytics-L2-WineQualityPrediction/) | Random Forest, SGD, SVC, stratified split, cross-validation | **Random Forest recommended**; the baseline "always Not good" achieves 86.4% accuracy, so models are evaluated using F1-score for good wines |
+| 3 | Level 2, Task 2 | [Wine Quality Prediction](DataAnalytics-L2-WineQualityPrediction/) | Random Forest, SGD, SVC, stratified split, training-set cross-validation | **SVC has the highest F1 for good wines**; Random Forest is more conservative and is the only model above the 86.4% majority-class baseline accuracy |
 
 ---
 
@@ -36,9 +36,9 @@ The missing-value strategy includes Age imputation using Pclass and Sex group me
 
 Predicts whether a red wine is classified as "good" (quality 7 or 8) or "not good" using 11 chemical measurements.
 
-The project covers class imbalance, removal of 240 duplicate rows, a stratified 80/20 train-test split, three classification algorithms, feature importance analysis, and model comparison using 5-fold cross-validation.
+The project covers class imbalance, removal of 240 duplicate rows, a stratified 80/20 train-test split, three classification algorithms, feature importance analysis, and model comparison using 5-fold cross-validation on the training set only.
 
-Alcohol, sulphates, and volatile acidity are among the most important features identified by the Random Forest model.
+SVC has the highest F1 for the Good class in the current evaluation, while Random Forest is more conservative and produces fewer false positives. Alcohol, sulphates, and volatile acidity are among the most important features identified by the Random Forest model.
 
 ---
 
