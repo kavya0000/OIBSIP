@@ -115,3 +115,5 @@ The primary datasets are included in their respective project folders.
 Completed as part of the Oasis Infobyte Internship Program.
 
 **GitHub:** [kavya0000](https://github.com/kavya0000)
+
+**Supplementary retail dataset note:** The UCI `Online Retail.xlsx` workbook is not bundled in this ZIP. The supplementary product-analysis notebook attempts to download it from UCI automatically; alternatively, run `download_online_retail.py` in the retail project folder or download it manually from https://archive.ics.uci.edu/dataset/352/online+retail.

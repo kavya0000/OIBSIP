@@ -126,5 +126,8 @@ Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository.
    `pip install pandas numpy matplotlib seaborn jupyter openpyxl`
 
 2. For the original analysis, keep `retail_sales_dataset.csv` in the same folder as the notebook.
-3. For the supplementary analysis, download the UCI Online Retail dataset separately and upload `Online Retail.xlsx` when prompted by the supplementary notebook.
-4. Open either notebook using Jupyter Notebook and select **Run All**.
+3. For the supplementary individual-product analysis, the source workbook (`Online Retail.xlsx`, approximately 22.6 MB) is intentionally not bundled in this project ZIP. The supplementary notebook now attempts to download it automatically from the official UCI repository when it is missing. If automatic download is unavailable, run `python download_online_retail.py` from this folder, or download the workbook from the [official UCI dataset page](https://archive.ics.uci.edu/dataset/352/online+retail) and place `Online Retail.xlsx` beside the supplementary notebook. In Google Colab, the notebook also offers a file-upload fallback.
+4. Install `openpyxl` for reading the Excel workbook: `pip install openpyxl`.
+5. Open either notebook using Jupyter Notebook and select **Run All**. The supplementary notebook requires internet access for its automatic download, or the workbook must be supplied manually.
+
+**Dataset citation:** Chen, D. (2015). *Online Retail* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33. The dataset is licensed under CC BY 4.0; retain attribution when reusing it.
