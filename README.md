@@ -26,7 +26,7 @@ Assesses and cleans the Titanic passenger dataset. The notebook documents missin
 
 ### 3. Wine Quality Prediction
 
-Builds binary classifiers for red-wine quality using 11 chemical measurements. The notebook compares SVC, SGD Classifier, and Random Forest using a stratified holdout set and cross-validation on training data. In the executed evaluation, SVC has the highest F1 score for the Good class; Random Forest has the highest test accuracy.
+Builds binary classifiers for red-wine quality using 11 chemical measurements. The notebook compares SVC, SGD Classifier, and Random Forest using a stratified holdout set and cross-validation on training data. Random Forest has the highest test accuracy (0.875) and test F1 for the Good class (0.553), while SVC has the highest mean 5-fold cross-validation F1 (0.515).
 
 ## Repository structure
 
