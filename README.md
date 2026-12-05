@@ -2,42 +2,39 @@
 
 **Intern:** Poleboina Kavya  
 **Track:** Data Analytics  
-**Tools:** Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · Jupyter Notebook
+**Tools:** Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook
 
-This repository contains my Data Analytics projects for the Oasis Infobyte Internship Program. Every project is a complete, runnable Jupyter Notebook with written observations after each step, a project README, the dataset and chart screenshots.
+This repository contains three completed Data Analytics task projects. Each project includes its notebook, relevant dataset files, a project README, and supporting charts.
 
----
+## Completed tasks
 
-## Projects
-
-| # | Level / Task | Project | Techniques | Key result |
-|---|---|---|---|---|
-| 1 | Level 1, Task 1 | [EDA on Retail Sales](DataAnalytics-L1-EDARetailSales) | Descriptive statistics, time-series trends, demographics, correlation heatmap | Items priced 300 or 500 are **39.6% of transactions but 88.4% of revenue** |
-| 2 | Level 1, Task 3 | [Cleaning Data (Titanic)](DataAnalytics-L1-CleaningData) | Data quality report, group-median imputation, IQR outlier handling, dtype correction | **866 null values reduced to 0**, with every decision documented |
-| 3 | Level 2, Task 2 | [Wine Quality Prediction](DataAnalytics-L2-WineQualityPrediction) | Random Forest, SGD, SVC, stratified split, cross-validation | **Random Forest** recommended; the baseline "always Not good" scores 86.4% accuracy, so models are judged on F1 for good wines |
-
----
+| # | Level / Task | Project | Main techniques |
+|---|---|---|---|
+| 1 | Level 1, Task 1 | [EDA on Retail Sales](DataAnalytics-L1-EDARetailSales/) | Descriptive statistics, customer demographics, category and price-point analysis, sales trends, correlation analysis |
+| 2 | Level 1, Task 3 | [Cleaning Data](DataAnalytics-L1-CleaningData/) | Data-quality assessment, missing-value treatment, duplicate checks, standardization, outlier review, data-type correction |
+| 3 | Level 2, Task 2 | [Wine Quality Prediction](DataAnalytics-L2-WineQualityPrediction/) | Data preprocessing, classification, stratified train/test split, cross-validation, model evaluation, feature importance |
 
 ## Project summaries
 
 ### 1. EDA on Retail Sales
-Analysis of 1,000 retail transactions (total revenue 456,000). Findings include a revenue split driven by price point rather than category, equal spending by gender, higher average spend among younger customers, and a weak Q3 (September is the lowest month). The notebook closes with four actionable business recommendations. A supplementary notebook separately analyses the top 10 individual products using the UCI Online Retail dataset.
 
-### 2. Cleaning Data (Titanic)
-Takes the raw Titanic dataset through a documented cleaning workflow: data quality report, missing-value strategy per column (Age by Pclass and Sex median, Embarked by mode, Cabin replaced by a flag), duplicate check, standardisation, IQR outlier treatment, data type correction and a before-versus-after summary. The cleaned data is saved to a CSV.
+Explores 1,000 transactions, customer demographics, category and price-point performance, monthly and quarterly trends, and numerical correlations. The notebook includes documented findings and business recommendations.
+
+### 2. Cleaning Data – Titanic Dataset
+
+Assesses and cleans the Titanic passenger dataset. The notebook documents missing-value treatment, duplicate checks, text standardization, outlier analysis, data-type correction, and before/after comparisons. The cleaned output is saved as `Titanic_cleaned.csv`.
 
 ### 3. Wine Quality Prediction
-Predicts whether a red wine is rated "good" (quality 7 or 8) from 11 chemical measurements. Covers class imbalance, removal of 240 duplicate rows, a stratified 80/20 split, three classifiers, feature importance (alcohol, sulphates and volatile acidity matter most) and a side-by-side comparison with 5-fold cross-validation.
 
----
+Builds binary classifiers for red-wine quality using 11 chemical measurements. The notebook compares SVC, SGD Classifier, and Random Forest using a stratified holdout set and cross-validation on training data. In the executed evaluation, SVC has the highest F1 score for the Good class; Random Forest has the highest test accuracy.
 
 ## Repository structure
 
-```
+```text
 OIBSIP/
+├── README.md
 ├── DataAnalytics-L1-EDARetailSales/
 │   ├── Poleboina_Kavya_L1_Task1_EDA_RetailSales.ipynb
-│   ├── Poleboina_Kavya_L1_Task1_Top10_Products.ipynb
 │   ├── retail_sales_dataset.csv
 │   ├── README.md
 │   └── screenshots/
@@ -47,38 +44,28 @@ OIBSIP/
 │   ├── Titanic_cleaned.csv
 │   ├── README.md
 │   └── screenshots/
-├── DataAnalytics-L2-WineQualityPrediction/
-│   ├── Poleboina_Kavya_L2_Task2_WineQuality.ipynb
-│   ├── winequality-red.csv
-│   ├── wine_quality_processed.csv
-│   ├── README.md
-│   └── screenshots/
-└── README.md
+└── DataAnalytics-L2-WineQualityPrediction/
+    ├── Poleboina_Kavya_L2_Task2_WineQuality.ipynb
+    ├── winequality-red.csv
+    ├── wine_quality_processed.csv
+    ├── README.md
+    └── screenshots/
 ```
 
----
+## Setup and run
 
-## How to run any project
+Install the libraries used by the projects:
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/kavya0000/OIBSIP.git
-   cd OIBSIP
-   ```
-2. Install the libraries:
-   ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-   ```
-3. Open a project folder, start `jupyter notebook`, open the `.ipynb` file and choose **Run All**. The primary datasets are included in their respective project folders. The supplementary Top 10 Products notebook requires the UCI Online Retail dataset, which can be downloaded separately.
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter openpyxl
+```
 
----
+Open the required project folder, start Jupyter Notebook, open its `.ipynb` file, and select **Run All**. The datasets required for the three notebooks are included in this repository.
 
-## Datasets and sources
-- **Retail Sales:** retail transactions dataset, 1,000 rows.
-- **Titanic:** Kaggle, "Titanic Dataset" by M Yasser H (CC0 Public Domain).
-- **Wine Quality:** Cortez et al. (2009), UCI Machine Learning Repository / Kaggle (CC BY 4.0).
+## Data sources
 
----
+- Retail Sales: dataset supplied with this project.
+- Titanic: Kaggle Titanic passenger dataset.
+- Wine Quality: Red Wine Quality dataset from the UCI Machine Learning Repository (Cortez et al., 2009).
 
-## About
-Completed as part of the Oasis Infobyte Internship Program. Connect with me on [GitHub](https://github.com/kavya0000).
+Completed as part of the Oasis Infobyte Data Analytics Internship Program.

@@ -4,7 +4,7 @@ Oasis Infobyte Internship | Data Analytics | Level 2, Task 2: Wine Quality Predi
 Intern: Poleboina Kavya
 
 ## Project overview
-This project predicts whether a red wine will be rated as **good** by tasters, using only its 11 chemical measurements. The notebook explores the data, explains the class imbalance, groups the quality scores into a binary target, trains Random Forest, SGD and SVC classifiers, compares them, and recommends one.
+This project predicts whether a red wine will be rated as **good** by tasters, using only its 11 chemical measurements. The notebook explores the data, explains the class imbalance, groups the quality scores into a binary target, trains Random Forest, SGD and SVC classifiers, compares them, and discusses the model choice in light of false positives and missed good wines.
 
 ## Dataset
 - File: `winequality-red.csv` (1,599 wines, 11 chemical features + `quality`)
@@ -31,20 +31,22 @@ Python, pandas, numpy, scikit-learn, matplotlib, seaborn, Jupyter Notebook
 ## Results
 | Model | Test accuracy | Recall (Good) | Precision (Good) | F1 (Good) | Macro F1 | 5-fold F1 (Good) |
 |---|---|---|---|---|---|---|
-| Random Forest | 0.875 | 0.568 | 0.538 | 0.553 | 0.740 | 0.537 |
-| SVC (RBF) | 0.805 | 0.784 | 0.392 | 0.523 | 0.700 | 0.522 |
-| SGD Classifier | 0.717 | 0.865 | 0.308 | 0.454 | 0.631 | 0.413 |
+| Random Forest | 0.893 | 0.351 | 0.722 | 0.473 | 0.707 | 0.399 |
+| SVC (RBF) | 0.805 | 0.784 | 0.392 | 0.523 | 0.700 | 0.515 |
+| SGD Classifier | 0.717 | 0.865 | 0.308 | 0.454 | 0.631 | 0.455 |
 
 A baseline that always predicts "Not good" scores 0.864 accuracy, so accuracy alone is not a fair way to rank these models.
 
 ## Key findings
-- **Random Forest is recommended for deployment.** It has the best F1 for good wines, the best macro F1, the fewest false alarms (18, against 45 for SVC and 72 for SGD), and it is the only model above the baseline accuracy.
-- **SVC is the better choice if missing a good wine is costly**, because it finds 29 of the 37 good wines in the test set (Random Forest finds 21).
+- **SVC is the strongest choice when identifying good wines is the main objective.** It has the highest test F1 for the Good class (0.523) and the highest mean 5-fold training CV F1 (0.515), finding 29 of 37 good wines with 45 false positives.
+- **Random Forest is more conservative.** It has the highest test accuracy (0.893), precision (0.722) and macro F1 (0.707), and only 5 false positives, but finds 13 of 37 good wines. It is the only model above the 0.864 majority-class baseline accuracy.
+- **SGD has the highest recall (0.865)** and finds 32 of 37 good wines, but also produces 72 false positives and has the lowest precision (0.308).
+- Five-fold cross-validation is performed on the training set only, leaving the test set held out.
 - **Alcohol, sulphates and volatile acidity matter most.** Higher alcohol and sulphates and lower volatile acidity go with better ratings. Residual sugar barely matters.
 - **Why binary:** a 3-class split leaves only about 63 low-quality wines (about 13 in the test set), too few to judge a model fairly.
 
 ## Limitations
-- The test set has only 37 good wines, so scores are noisy. Cross-validation is included to check this.
+- The test set has only 37 good wines, so scores are noisy. Five-fold cross-validation is performed on the training set to provide a second view without using the held-out test set.
 - Models use mostly default settings. Hyper-parameter tuning and SMOTE are natural next steps.
 - Quality is a human opinion, and the data covers one region and red wine only.
 
@@ -56,6 +58,10 @@ Correlation heatmap: ![Correlation heatmap](screenshots/correlation_heatmap.png)
 Confusion matrices: ![Confusion matrices](screenshots/confusion_matrices.png)
 
 Feature importance: ![Feature importance](screenshots/feature_importance.png)
+
+Top features by quality: ![Top features by quality](screenshots/top_features_by_quality.png)
+
+Feature distributions: ![Feature distributions](screenshots/feature_distributions.png)
 
 Model comparison: ![Model comparison](screenshots/model_comparison.png)
 

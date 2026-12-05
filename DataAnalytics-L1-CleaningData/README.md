@@ -20,7 +20,7 @@ Python, pandas, numpy, matplotlib, seaborn, Jupyter Notebook
 | 2. Missing values | **Age** (177 missing): filled with the median of each Pclass and Sex group. **Embarked** (2 missing): filled with the most common port. **Cabin** (687 missing, 77%): dropped and replaced by a `HasCabin` flag |
 | 3. Duplicates | Checked for duplicate rows and repeated passenger IDs. None were found, so 0 rows were removed |
 | 4. Standardisation | Stripped stray spaces (2 names had them), made `Sex` consistent, turned `Embarked` codes into full port names |
-| 5. Outliers (IQR method) | Age, SibSp and Parch retained because the values are genuine. Fare capped at the 99th percentile in a new `Fare_capped` column |
+| 5. Outliers (IQR method) | Flagged 33 Age, 116 Fare, 46 SibSp and 213 Parch values. Age/SibSp/Parch retained with reasons; 9 Fare values above the 99th percentile (249.01) capped in `Fare_capped`; original `Fare` preserved |
 | 6. Data types | IDs as text, `Survived`, `Pclass`, `Sex` and `Embarked` as category, counts as int, amounts as float |
 | 7. Before vs after | Summary table comparing the raw and cleaned data |
 | 8. Output | Saved `Titanic_cleaned.csv` |
@@ -39,8 +39,8 @@ The column count goes up because the notebook adds helpful columns (`Age_was_mis
 ## Key decisions and why
 - **Group median for Age:** median ages differ a lot by class and sex (for example 40 for first-class men and 21.5 for third-class women), so one overall average would be less accurate.
 - **Cabin dropped:** 77% was missing, which is too much to fill in reliably. The `HasCabin` flag keeps the one useful signal.
-- **Fare outliers capped, not removed:** the very high fares (up to 512) are real, but they would skew averages. Capping keeps every passenger while limiting the effect.
-- **Parch outliers retained:** for `Parch` the IQR is 0, so the IQR rule flags every non-zero value (213 rows). That is a limit of the method on this column, not a sign of bad data.
+- **Fare outliers capped, not removed:** the 99th-percentile threshold is 249.01; 9 fares exceed it. A separate `Fare_capped` column limits their influence while the original `Fare` remains unchanged. No passenger rows are removed.
+- **Parch outliers retained:** for `Parch` the IQR is 0, so the IQR rule flags every non-zero value (213 rows). That is a limitation of the method on this zero-heavy count column, not a sign that those records are bad data.
 
 ## Screenshots
 Outlier box plots (before treatment):
