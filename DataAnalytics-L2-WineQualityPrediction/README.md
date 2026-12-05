@@ -31,15 +31,15 @@ Python, pandas, numpy, scikit-learn, matplotlib, seaborn, Jupyter Notebook
 ## Results
 | Model | Test accuracy | Recall (Good) | Precision (Good) | F1 (Good) | Macro F1 | 5-fold F1 (Good) |
 |---|---|---|---|---|---|---|
-| Random Forest | 0.893 | 0.351 | 0.722 | 0.473 | 0.707 | 0.399 |
+| Random Forest | 0.875 | 0.568 | 0.538 | 0.553 | 0.740 | 0.480 |
 | SVC (RBF) | 0.805 | 0.784 | 0.392 | 0.523 | 0.700 | 0.515 |
-| SGD Classifier | 0.717 | 0.865 | 0.308 | 0.454 | 0.631 | 0.455 |
+| SGD Classifier | 0.717 | 0.865 | 0.308 | 0.454 | 0.631 | 0.444 |
 
 A baseline that always predicts "Not good" scores 0.864 accuracy, so accuracy alone is not a fair way to rank these models.
 
 ## Key findings
-- **SVC is the strongest choice when identifying good wines is the main objective.** It has the highest test F1 for the Good class (0.523) and the highest mean 5-fold training CV F1 (0.515), finding 29 of 37 good wines with 45 false positives.
-- **Random Forest is more conservative.** It has the highest test accuracy (0.893), precision (0.722) and macro F1 (0.707), and only 5 false positives, but finds 13 of 37 good wines. It is the only model above the 0.864 majority-class baseline accuracy.
+- **Cross-validation:** SVC has the highest mean 5-fold training CV F1 (0.515), finding 29 of 37 good wines with 45 false positives.
+- **Random Forest** has the highest test accuracy (0.875), test precision (0.538), test F1 (0.553) and macro F1 (0.740). It finds 21 of 37 good wines and produces 18 false positives. It is the only model above the 0.864 majority-class baseline accuracy.
 - **SGD has the highest recall (0.865)** and finds 32 of 37 good wines, but also produces 72 false positives and has the lowest precision (0.308).
 - Five-fold cross-validation is performed on the training set only, leaving the test set held out.
 - **Alcohol, sulphates and volatile acidity matter most.** Higher alcohol and sulphates and lower volatile acidity go with better ratings. Residual sugar barely matters.
