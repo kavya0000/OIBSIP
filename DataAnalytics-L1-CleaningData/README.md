@@ -32,7 +32,7 @@ Python, pandas, numpy, matplotlib, seaborn, Jupyter Notebook
 | Columns | 12 | 15 |
 | Total null values | 866 | 0 |
 | Duplicate rows | 0 | 0 |
-| Columns with a suitable dtype | 7 of 12 | 15 of 15 |
+| Columns with a suitable dtype | 7 of 12 | 11 of 11 |
 
 The column count goes up because the notebook adds helpful columns (`Age_was_missing`, `HasCabin`, `Survived_Label`, `Fare_capped`) and drops `Cabin`.
 
