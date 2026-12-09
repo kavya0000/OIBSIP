@@ -80,7 +80,7 @@ The following results are taken from the uploaded notebook's executed output. Th
 - Revenue is calculated as `Quantity × UnitPrice`.
 - Products are grouped by `Description` and ranked by the sum of positive quantities.
 - Total revenue and sales-record counts are retained as supporting measures.
-**Data limitation:** The product-level data used in this notebook does not contain `StockCode` or `InvoiceNo`. Therefore, products are identified by their descriptions, and `Sales_Records` represents the number of transaction rows, not distinct invoices.
+**Data limitation:** The product-level extract used for this analysis does not contain `StockCode` or `InvoiceNo`. Therefore, products are identified by their descriptions, and `Sales_Records` represents transaction rows, not distinct invoices. The full UCI workbook is not bundled because it is approximately 22.6 MB; the repository includes the derived top-10 ranking and supporting outlier summaries so the notebook can run offline. To recompute from source, place `Online Retail.xlsx` or `online_retail.csv` in this project folder and rerun the notebook.
 **Outlier treatment:** Two extreme transaction records were identified: `PAPER CRAFT , LITTLE BIRDIE` (80,995 units) and `MEDIUM CERAMIC TOP STORAGE JAR` (74,215 units). Both records were excluded from the product-ranking analysis using a 10,000-unit threshold. This is an analysis-specific filtering rule, not a statistically established outlier boundary.
 ## Key Findings
 - The original dataset provides insights into retail sales performance, customer demographics, and product-category purchasing patterns.
@@ -102,6 +102,10 @@ DataAnalytics-L1-EDARetailSales/
 │
 ├── Poleboina_Kavya_L1_Task1_EDA_RetailSales.ipynb
 ├── retail_sales_dataset.csv
+├── top_10_products.csv
+├── top_15_product_transactions.csv
+├── product_outlier_records.csv
+├── product_quantity_summary.csv
 ├── README.md
 │
 └── screenshots/
@@ -110,7 +114,7 @@ DataAnalytics-L1-EDARetailSales/
 ## Installation and Execution
 ### Step 1: Install required libraries
 ```bash
-pip install pandas numpy matplotlib seaborn jupyter ucimlrepo
+pip install pandas numpy matplotlib seaborn jupyter openpyxl ucimlrepo
 ```
 ### Step 2: Open the project folder
 ```bash

@@ -5,7 +5,7 @@
 **Track:** Data Analytics  
 **Tools:** Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook
 
-This repository contains three completed Data Analytics task projects. Each project includes its notebook, relevant dataset files, a project README, and supporting charts.
+This repository contains three Data Analytics task projects. Each project includes its notebook, relevant dataset or derived supporting files, a project README, and supporting charts. All three notebooks were executed from clean kernels after review; no notebook execution errors remained.
 
 ## Completed tasks
 
