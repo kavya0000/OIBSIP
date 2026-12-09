@@ -26,8 +26,8 @@ The current repository contains 3 tasks, which meets the stated minimum of 3. Be
 
 ## Remaining steps that require your account or screen recording
 
-- [ ] Confirm the public GitHub repository is named exactly `OIBSIP`.
-- [ ] Push the reviewed files to `https://github.com/kavya0000/OIBSIP`.
+- [x] Confirm the public GitHub repository is named exactly `OIBSIP`.
+- [x] Push the reviewed files to `https://github.com/kavya0000/OIBSIP`.
 - [ ] Record a separate end-to-end demo video for each completed project.
 - [ ] Start every video with a static title card for at least 2 seconds showing the full name, assigned track, and task title.
 - [ ] Show the notebook/report functioning end-to-end after the title card; do not show only static screenshots.
